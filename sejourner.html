@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hôtels, restaurants et agences de voyages à Sbeïtla — guide pratique pour planifier votre séjour en Tunisie avec la DMO Sbeïtla.">
+    <title>Planifier votre Séjour à Sbeïtla — Hébergements & Restaurants | DMO Sbeïtla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo" id="main-logo">
+                <span class="logo-icon"><i class="fa-solid fa-monument"></i></span>
+                <div class="logo-text">
+                    <span class="brand-name">SBEÏTLA</span>
+                    <span class="brand-sub">DMO TOURISME</span>
+                </div>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fa-solid fa-compass"></i> Découvrir Sbeïtla</a></li>
+                    <li><a href="festivals.html" class="nav-link"><i class="fa-solid fa-calendar-days"></i> Que faire ?</a></li>
+                    <li><a href="sejourner.html" class="nav-link active"><i class="fa-solid fa-bed"></i> Planifier votre séjour</a></li>
+                    <li><a href="circuits.html" class="nav-link"><i class="fa-solid fa-route"></i> Les circuits</a></li>
+                    <li><a href="boutique.html" class="nav-link"><i class="fa-solid fa-shop"></i> Boutique</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                    <li class="theme-switcher">
+                        <button id="themeToggle" aria-label="Changer le thème" title="Changer le thème"><i class="fa-solid fa-palette"></i></button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 80px;">
+
+        <!-- PAGE HERO -->
+        <div class="page-hero" id="sejourner-hero">
+            <div class="page-hero-bg" style="background-image: url('assets/ruins.png');"></div>
+            <div class="page-hero-overlay"></div>
+            <div class="page-hero-content">
+                <span class="subtitle"><i class="fa-solid fa-map-location-dot"></i> Guide Pratique</span>
+                <h1>Planifier Votre Séjour</h1>
+                <p>Hôtels, restaurants et agences de voyages sélectionnés pour vous offrir la meilleure expérience à Sbeïtla.</p>
+            </div>
+        </div>
+
+        <!-- DIRECTORY SECTION -->
+        <section class="stay-section section-padding" id="directory">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle"><i class="fa-solid fa-compass"></i> Annuaire Local</span>
+                    <h2 class="section-title">Hébergements, Restaurants & Agences</h2>
+                    <div class="underline"></div>
+                    <p class="section-intro">Découvrez nos partenaires locaux soigneusement sélectionnés pour vous garantir un séjour authentique et confortable à Sbeïtla.</p>
+                </div>
+
+                <!-- Filter Bar -->
+                <div class="directory-filter-bar" id="directoryTabs">
+                    <button class="dir-filter-btn active" data-filter="all" id="filter-all"><i class="fa-solid fa-border-all"></i> Tous</button>
+                    <button class="dir-filter-btn" data-filter="hotel" id="filter-hotel"><i class="fa-solid fa-hotel"></i> Hôtels</button>
+                    <button class="dir-filter-btn" data-filter="restaurant" id="filter-restaurant"><i class="fa-solid fa-utensils"></i> Restaurants</button>
+                    <button class="dir-filter-btn" data-filter="agency" id="filter-agency"><i class="fa-solid fa-map"></i> Agences</button>
+                </div>
+
+                <!-- Directory Grid -->
+                <div class="directory-grid" id="directoryGrid">
+
+                    <!-- Hôtel Sufetula -->
+                    <div class="dir-card hotel" data-type="hotel">
+                        <img src="https://image.resabooking.com/images/hotel/Sufetula_3.jpg" alt="Hôtel Sufetula — Vue sur le site archéologique de Sbeïtla" style="width:100%; height:200px; object-fit:cover;">
+                        <div class="dir-card-badge"><i class="fa-solid fa-hotel"></i> Hôtel</div>
+                        <div class="dir-card-body">
+                            <div class="dir-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span class="class-text">3 Étoiles</span>
+                            </div>
+                            <h4 class="dir-name">Hôtel Sufetula</h4>
+                            <p class="dir-info-text"><i class="fa-solid fa-location-dot"></i> Route de Kasserine — Vue sur le site</p>
+                            <div class="dir-metrics">
+                                <span class="metric-item"><i class="fa-solid fa-bed"></i> <strong>118 lits</strong></span>
+                            </div>
+                            <div class="dir-contact">
+                                <a href="tel:77465911" class="tel-link"><i class="fa-solid fa-phone"></i> 77 465 911</a>
+                                <a href="tel:98610151" class="tel-link"><i class="fa-solid fa-mobile-screen"></i> 98 610 151</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hôtel Byzacène -->
+                    <div class="dir-card hotel" data-type="hotel">
+                        <div class="dir-card-badge"><i class="fa-solid fa-hotel"></i> Hôtel</div>
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/c4/64/62/vue-exterieure-terrasse.jpg?w=1200&h=-1&s=1" alt="Hôtel Byzacène — Terrasse extérieure" style="width:100%; height:200px; object-fit:cover;">
+                        <div class="dir-card-body">
+                            <div class="dir-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span class="class-text">4 Étoiles</span>
+                            </div>
+                            <h4 class="dir-name">Hôtel Byzacène</h4>
+                            <p class="dir-info-text"><i class="fa-solid fa-location-dot"></i> Zone Touristique, Route Nationale n°13</p>
+                            <div class="dir-metrics">
+                                <span class="metric-item"><i class="fa-solid fa-bed"></i> <strong>212 lits</strong></span>
+                            </div>
+                            <div class="dir-contact">
+                                <a href="tel:77465236" class="tel-link"><i class="fa-solid fa-phone"></i> 77 465 236</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hôtel El Mehdi -->
+                    <div class="dir-card hotel" data-type="hotel">
+                        <div class="dir-card-badge"><i class="fa-solid fa-hotel"></i> Hôtel</div>
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.UDUxd9m_V1Y0zTn45l0-CwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Hôtel El Mehdi — Image" style="width:100%; height:200px; object-fit:cover;">
+                        <div class="dir-card-body">
+                            <div class="dir-rating">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span class="class-text">2 Étoiles</span>
+                            </div>
+                            <h4 class="dir-name">Hôtel El Mehdi</h4>
+                            <p class="dir-info-text"><i class="fa-solid fa-location-dot"></i> Avenue du 14 Janvier</p>
+                            <div class="dir-metrics">
+                                <span class="metric-item"><i class="fa-solid fa-bed"></i> <strong>46 lits</strong></span>
+                            </div>
+                            <div class="dir-contact">
+                                <a href="tel:9246845" class="tel-link"><i class="fa-solid fa-mobile-screen"></i> 92 468 45</a>
+                                <a href="tel:77468452" class="tel-link"><i class="fa-solid fa-phone"></i> 77 468 452</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Restaurant Flavius -->
+                    <div class="dir-card restaurant" data-type="restaurant">
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.PpVwQiOX8vu-wWU0G5T3dQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Restaurant Flavius — Image" style="width:100%; height:200px; object-fit:cover;">
+                        <div class="dir-card-badge restaurant-badge"><i class="fa-solid fa-utensils"></i> Restaurant</div>
+                        <div class="dir-card-body">
+                            <div class="dir-rating">
+                                <i class="fa-solid fa-utensils gold-text"></i><i class="fa-solid fa-utensils gold-text"></i>
+                                <span class="class-text">2 Fourchettes</span>
+                            </div>
+                            <h4 class="dir-name">Restaurant Flavius</h4>
+                            <p class="dir-info-text"><i class="fa-solid fa-location-dot"></i> Avenue du 14 Janvier</p>
+                            <div class="dir-metrics">
+                                <span class="metric-item"><i class="fa-solid fa-users"></i> <strong>120 couverts</strong></span>
+                            </div>
+                            <div class="dir-contact">
+                                <a href="tel:98357767" class="tel-link"><i class="fa-solid fa-mobile-screen"></i> 98 357 767</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Restaurant Le Capitole -->
+                    <div class="dir-card restaurant" data-type="restaurant">
+                        <div class="dir-card-badge restaurant-badge"><i class="fa-solid fa-utensils"></i> Restaurant</div>
+                        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/24/4a/36/au-coeur-de-la-medina.jpg?w=600&h=600&s=1" alt="Restaurant Le Capitole — Image" style="width:100%; height:200px; object-fit:cover;">
+                        <div class="dir-card-body">
+                            <div class="dir-rating">
+                                <i class="fa-solid fa-utensils gold-text"></i><i class="fa-solid fa-utensils gold-text"></i>
+                                <span class="class-text">2 Fourchettes</span>
+                            </div>
+                            <h4 class="dir-name">Restaurant Le Capitole</h4>
+                            <p class="dir-info-text"><i class="fa-solid fa-location-dot"></i> Avenue du 14 Janvier</p>
+                            <div class="dir-metrics">
+                                <span class="metric-item"><i class="fa-solid fa-users"></i> <strong>120 couverts</strong></span>
+                            </div>
+                            <div class="dir-contact">
+                                <a href="tel:24141368" class="tel-link"><i class="fa-solid fa-mobile-screen"></i> 24 141 368</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Restaurant Parc Sfeitla -->
+                    <div class="dir-card restaurant" data-type="restaurant">
+                        <div class="dir-card-badge restaurant-badge"><i class="fa-solid fa-utensils"></i> Restaurant</div>
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.NMBdN4IWv9XbgMPCmjiedQHaF7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Restaurant Parc Sfeitla — Image" style="width:100%; height:200px; object-fit:cover;">
+                        <div class="dir-card-body">
+                            <div class="dir-rating">
+                                <i class="fa-solid fa-utensils gold-text"></i><i class="fa-solid fa-utensils gold-text"></i>
+                                <span class="class-text">2 Fourchettes</span>
+                            </div>
+                            <h4 class="dir-name">Restaurant Parc Sfeitla</h4>
+                            <p class="dir-info-text"><i class="fa-solid fa-location-dot"></i> Parc de Sbeïtla</p>
+                            <div class="dir-metrics">
+                                <span class="metric-item"><i class="fa-solid fa-users"></i> <strong>100 couverts</strong></span>
+                            </div>
+                            <div class="dir-contact">
+                                <a href="tel:77467711" class="tel-link"><i class="fa-solid fa-phone"></i> 77 467 711</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Agence Royaume des Voyages -->
+                    <div class="dir-card agency" data-type="agency">
+                        <div class="dir-card-badge agency-badge"><i class="fa-solid fa-map"></i> Agence</div>
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.I02RyhnsJVVoafCciEfoowHaHb?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Royaume des Voyages — Image" style="width:100%; height:120px; object-fit:cover;">
+                        <div class="dir-card-body">
+                            <h4 class="dir-name">Royaume des Voyages</h4>
+                            <p class="dir-info-text"><i class="fa-solid fa-location-dot"></i> Rue d'Algérie, Sbeïtla</p>
+                            <p style="font-size:0.85rem; color:var(--text-secondary); margin-bottom:1rem;">Circuits culturels, écotourisme et organisation de séjours sur mesure dans la région.</p>
+                            <div class="dir-contact">
+                                <a href="tel:94787105" class="tel-link"><i class="fa-solid fa-mobile-screen"></i> 94 787 105</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Agence Voyages du Royaume -->
+                    <div class="dir-card agency" data-type="agency">
+                        <div class="dir-card-badge agency-badge"><i class="fa-solid fa-map"></i> Agence</div>
+                        <img src="https://th.bing.com/th/id/R.a791bd7610abf827a2ac7db60559ea15?rik=9awaypoIy%2fEFFg&riu=http%3a%2f%2fapi.royaumevoyages.com%2fpublic%2ffront%2fimages%2flogo%2flogo.png&ehk=Sjpa8%2fmx28wYqSz%2f6ffBGYtcJjULbvrSG1MoccjTJRE%3d&risl=&pid=ImgRaw&r=0" alt="Voyages du Royaume — Image" style="width:100%; height:120px; object-fit:cover;">
+                        <div class="dir-card-body">
+                            <h4 class="dir-name">Voyages du Royaume</h4>
+                            <p class="dir-info-text"><i class="fa-solid fa-location-dot"></i> Parc de Sbeïtla</p>
+                            <p style="font-size:0.85rem; color:var(--text-secondary); margin-bottom:1rem;">Spécialiste du tourisme rural et agrotourisme dans la région du Kasserine et Sbeïtla.</p>
+                            <div class="dir-contact">
+                                <a href="tel:98110703" class="tel-link"><i class="fa-solid fa-mobile-screen"></i> 98 110 703</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="margin-bottom:1rem;">
+                        <span class="logo-icon"><i class="fa-solid fa-monument"></i></span>
+                        <div class="logo-text"><span class="brand-name">SBEÏTLA</span><span class="brand-sub">DMO TOURISME</span></div>
+                    </div>
+                    <p>Destination Management Organization de Sbeïtla — votre partenaire pour des expériences authentiques au cœur de la Tunisie.</p>
+                </div>
+                <div class="footer-links">
+                    <h5>Navigation</h5>
+                    <ul>
+                        <li><a href="index.html">Découvrir Sbeïtla</a></li>
+                        <li><a href="festivals.html">Que faire ?</a></li>
+                        <li><a href="sejourner.html">Planifier votre séjour</a></li>
+                        <li><a href="circuits.html">Les circuits</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h5>Contact DMO</h5>
+                    <p><i class="fa-solid fa-envelope" style="color:var(--gold);"></i> <a href="mailto:dmosbeitla@gmail.com">dmosbeitla@gmail.com</a></p>
+                    <p style="margin-top:0.5rem;"><i class="fa-brands fa-facebook" style="color:#1877F2;"></i> Dmo Sbeitla</p>
+                    <p style="margin-top:0.5rem;"><i class="fa-brands fa-instagram" style="color:#E4405F;"></i> @dmosbeitla</p>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 DMO Sbeïtla. Tous droits réservés.</p></div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

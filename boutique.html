@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boutique DMO Sbeïtla — Huiles d'olive bio, vinaigres de pomme, artisanat en alfa et produits du terroir tunisien. Située face au site archéologique.">
+    <title>Boutique DMO Sbeïtla — Produits du Terroir Authentiques</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo" id="main-logo">
+                <span class="logo-icon"><i class="fa-solid fa-monument"></i></span>
+                <div class="logo-text">
+                    <span class="brand-name">SBEÏTLA</span>
+                    <span class="brand-sub">DMO TOURISME</span>
+                </div>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fa-solid fa-compass"></i> Découvrir Sbeïtla</a></li>
+                    <li><a href="festivals.html" class="nav-link"><i class="fa-solid fa-calendar-days"></i> Que faire ?</a></li>
+                    <li><a href="sejourner.html" class="nav-link"><i class="fa-solid fa-bed"></i> Planifier votre séjour</a></li>
+                    <li><a href="circuits.html" class="nav-link"><i class="fa-solid fa-route"></i> Les circuits</a></li>
+                    <li><a href="boutique.html" class="nav-link active"><i class="fa-solid fa-shop"></i> Boutique</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                    <li class="theme-switcher">
+                        <button id="themeToggle" aria-label="Changer le thème" title="Changer le thème"><i class="fa-solid fa-palette"></i></button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 80px;">
+
+        <!-- PAGE HERO -->
+        <div class="page-hero" id="boutique-hero">
+            <div class="page-hero-bg" style="background-image: url('assets/olive_oil.png');"></div>
+            <div class="page-hero-overlay"></div>
+            <div class="page-hero-content">
+                <span class="subtitle"><i class="fa-solid fa-shop"></i> Boutique DMO Sbeïtla</span>
+                <h1>Nos Produits du Terroir</h1>
+                <p>Directement des producteurs locaux à votre table — huiles d'olive bio, vinaigres, pommes et artisanat authentique.</p>
+            </div>
+        </div>
+
+        <!-- PRODUITS SECTION -->
+        <section class="section-padding" id="produits">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle"><i class="fa-solid fa-leaf"></i> Vente Directe</span>
+                    <h2 class="section-title">Produits du Terroir de Sbeïtla</h2>
+                    <div class="underline"></div>
+                    <p class="section-intro">La Boutique DMO vous propose des produits 100% locaux, sans intermédiaire — directement des artisans et agriculteurs de la région du Kasserine.</p>
+                </div>
+
+                <div class="product-grid">
+                    <!-- Huile d'olive -->
+                    <div class="product-card">
+                        <img src="assets/olive_oil.png" alt="Huile d'olive extra-vierge bio de Sbeïtla" class="product-card-img">
+                        <div class="product-card-body">
+                            <h4><i class="fa-solid fa-bottle-droplet" style="color:var(--gold);"></i> Huile d'Olive Extra-Vierge Bio</h4>
+                            <p>Extraite à froid des oliveraies millenniaires de la région. Certifiée biologique, aromatique et d'une qualité exceptionnelle — l'Or Liquide de Sbeïtla.</p>
+                            <span class="product-tag"><i class="fa-solid fa-leaf"></i> Certifié Bio</span>
+                            <span class="product-tag" style="margin-left:0.4rem; color:var(--gold); background:var(--gold-light); border-color:rgba(197,146,35,0.2);"><i class="fa-solid fa-award"></i> Slow Food</span>
+                        </div>
+                    </div>
+
+                    <!-- Vinaigre de Pomme -->
+                    <div class="product-card">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.SzOAoxQLYTJdC0JQRCKonwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Vergers de pommes de Sbiba" class="product-card-img">
+                        <div class="product-card-body">
+                            <h4><i class="fa-solid fa-apple-whole" style="color:var(--clay);"></i> Vinaigre de Pomme de Sbiba</h4>
+                            <p>Fabriqué artisanalement à partir des pommes de Sbiba, variété réputée à l'international. Non filtré, riche en enzymes naturels et plein de bienfaits.</p>
+                            <span class="product-tag"><i class="fa-solid fa-leaf"></i> Artisanal</span>
+                        </div>
+                    </div>
+
+                    <!-- Alfa Artisanat -->
+                    <div class="product-card">
+                        <img src="https://espiritodacomporta.com/app/uploads/2019/09/shops_carvalhal.png" alt="Artisanat en alfa — Sbeïtla" class="product-card-img">
+                        <div class="product-card-body">
+                            <h4><i class="fa-solid fa-rug" style="color:var(--pine);"></i> Artisanat en Alfa</h4>
+                            <p>Paniers, chapeaux, nattes et luminaires tressés à la main par les artisanes locales. Chaque pièce est unique et raconte l'histoire des steppes de Sbeïtla.</p>
+                            <span class="product-tag"><i class="fa-solid fa-hands"></i> Fait main</span>
+                        </div>
+                    </div>
+
+                    <!-- Pommes de Sbiba -->
+                    <div class="product-card">
+                        <img src="https://kapitalis.com/tunisie/wp-content/uploads/2022/08/Pommes-de-Sbiba.jpg" alt="Produits locaux de Sbeïtla" class="product-card-img">
+                        <div class="product-card-body">
+                            <h4><i class="fa-solid fa-seedling" style="color:var(--pine);"></i> Pommes de Sbiba</h4>
+                            <p>Les célèbres pommes de Sbiba, exportées à l'étranger, sont disponibles en saison directement à la boutique DMO. Croquantes, sucrées et sans pesticides.</p>
+                            <span class="product-tag"><i class="fa-solid fa-leaf"></i> Certifié Bio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOCALISATION SECTION -->
+        <section class="section-padding background-dark-alt" id="localisation">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle"><i class="fa-solid fa-map-location-dot"></i> Nous Trouver</span>
+                    <h2 class="section-title">Localisation de la Boutique</h2>
+                    <div class="underline"></div>
+                    <p class="section-intro">Notre boutique est idéalement située face au Site Archéologique, à côté du Musée Archéologique de Sbeïtla.</p>
+                </div>
+                <div class="pillar-feature-row" style="margin-top:3rem;">
+                    <div>
+                        <!-- Info Cards -->
+                        <div style="display:flex; flex-direction:column; gap:1.25rem;">
+                            <div class="contact-info-card">
+                                <div class="ci-icon gold-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h5>Adresse</h5>
+                                    <p>Face au Site Archéologique, à côté du Musée Archéologique de Sbeïtla</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-card">
+                                <div class="ci-icon pine-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <h5>Horaires d'ouverture</h5>
+                                    <p>Lundi – Samedi : 08h00 – 18h00<br>Dimanche : 09h00 – 14h00</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-card">
+                                <div class="ci-icon clay-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h5>Contact</h5>
+                                    <a href="mailto:dmosbeitla@gmail.com">dmosbeitla@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-info-card">
+                                <div class="ci-icon" style="background:rgba(24,119,242,0.08); color:#1877F2; border:1px solid rgba(24,119,242,0.2);">
+                                    <i class="fa-brands fa-facebook"></i>
+                                </div>
+                                <div>
+                                    <h5>Réseaux Sociaux</h5>
+                                    <p>Facebook : <strong>Dmo Sbeitla</strong><br>Instagram : <strong>@dmosbeitla</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="boutique-map-wrapper">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3237.954644026338!2d9.112104000000001!3d35.239634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12fceb7cd36274e7%3A0x6b77af53f7c5e2d6!2sSbeitla%20Archaeological%20Site!5e0!3m2!1sfr!2stn!4v1700000000000!5m2!1sfr!2stn"
+                            height="420"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="margin-bottom:1rem;">
+                        <span class="logo-icon"><i class="fa-solid fa-monument"></i></span>
+                        <div class="logo-text"><span class="brand-name">SBEÏTLA</span><span class="brand-sub">DMO TOURISME</span></div>
+                    </div>
+                    <p>Destination Management Organization de Sbeïtla — votre partenaire pour des expériences authentiques au cœur de la Tunisie.</p>
+                </div>
+                <div class="footer-links">
+                    <h5>Navigation</h5>
+                    <ul>
+                        <li><a href="index.html">Découvrir Sbeïtla</a></li>
+                        <li><a href="festivals.html">Que faire ?</a></li>
+                        <li><a href="sejourner.html">Planifier votre séjour</a></li>
+                        <li><a href="circuits.html">Les circuits</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h5>Contact DMO</h5>
+                    <p><i class="fa-solid fa-envelope" style="color:var(--gold);"></i> <a href="mailto:dmosbeitla@gmail.com">dmosbeitla@gmail.com</a></p>
+                    <p style="margin-top:0.5rem;"><i class="fa-brands fa-facebook" style="color:#1877F2;"></i> Dmo Sbeitla</p>
+                    <p style="margin-top:0.5rem;"><i class="fa-brands fa-instagram" style="color:#E4405F;"></i> @dmosbeitla</p>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 DMO Sbeïtla. Tous droits réservés.</p></div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

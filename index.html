@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Découvrez Sbeïtla (Sufetula) : Site archéologique romain exceptionnel, Djebel Semama, écotourisme, produits agricoles biologiques et circuits immersifs organisés par la DMO Sbeïtla.">
+    <title>Découvrir Sbeïtla — DMO Sbeïtla Tourisme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo" id="main-logo">
+                <span class="logo-icon"><i class="fa-solid fa-monument"></i></span>
+                <div class="logo-text">
+                    <span class="brand-name">SBEÏTLA</span>
+                    <span class="brand-sub">DMO TOURISME</span>
+                </div>
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link active"><i class="fa-solid fa-compass"></i> Découvrir
+                            Sbeïtla</a></li>
+                    <li><a href="festivals.html" class="nav-link"><i class="fa-solid fa-calendar-days"></i> Que faire
+                            ?</a></li>
+                    <li><a href="sejourner.html" class="nav-link"><i class="fa-solid fa-bed"></i> Planifier votre
+                            séjour</a></li>
+                    <li><a href="circuits.html" class="nav-link"><i class="fa-solid fa-route"></i> Les circuits</a></li>
+                    <li><a href="boutique.html" class="nav-link"><i class="fa-solid fa-shop"></i> Boutique</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                    <li class="theme-switcher">
+                        <button id="themeToggle" aria-label="Changer le thème" title="Changer le thème">
+                            <i class="fa-solid fa-palette"></i>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-star"></i>
+                    <span>Destination Authentique de Tunisie</span>
+                </div>
+                <h1 class="hero-title">Découvrir <span class="highlight">Sbeïtla</span></h1>
+                <p class="hero-description">L'éclat de l'Antique, le souffle de la Montagne, la générosité de la Terre
+                </p>
+                <div class="hero-ctas">
+                    <a href="circuits.html" class="btn btn-primary" id="hero-cta-circuits">
+                        <i class="fa-solid fa-route"></i> Explorer les Circuits
+                    </a>
+                    <a href="sejourner.html" class="btn btn-secondary" id="hero-cta-plan">
+                        <i class="fa-solid fa-calendar-check"></i> Planifier mon Séjour
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">50 ha</span>
+                        <span class="stat-label">Site Archéologique</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">1314 m</span>
+                        <span class="stat-label">Djebel Semama</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">7+</span>
+                        <span class="stat-label">Festivals Annuels</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">3</span>
+                        <span class="stat-label">Circuits Immersifs</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <div class="arrow"></div>
+            </div>
+        </section>
+
+        <!-- TOURISME CULTUREL ET HISTORIQUE -->
+        <section class="section-padding" id="culturel">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle"><i class="fa-solid fa-landmark"></i> Patrimoine Millénaire</span>
+                    <h2 class="section-title">Tourisme Culturel et Historique</h2>
+                    <div class="underline"></div>
+                    <p class="section-intro">Sbeïtla abrite l'un des sites archéologiques romains les mieux conservés
+                        d'Afrique du Nord, avec un Capitole unique dans le monde romain.</p>
+                </div>
+
+                <!-- Feature Cards with images -->
+                <div class="pillar-feature-row">
+                    <div class="pillar-img-card">
+                        <img src="assets/capitole.png" alt="Site Archéologique de Sbeïtla - Capitole Romain"
+                            class="pillar-img">
+                        <div class="pillar-img-caption">
+                            <span class="badge gold-badge"><i class="fa-solid fa-monument"></i> Site UNESCO
+                                Candidat</span>
+                            <h3>Le Capitole de Sufetula</h3>
+                            <p>Unique dans le monde romain — trois temples distincts dédiés à Jupiter, Junon et Minerve
+                            </p>
+                        </div>
+                    </div>
+                    <div class="pillar-info-col">
+                        <div class="info-item-card">
+                            <div class="info-icon gold-icon"><i class="fa-solid fa-landmark"></i></div>
+                            <div>
+                                <h4>Le Site Archéologique de Sbeïtla</h4>
+                                <p>S'étendant sur 50 hectares, c'est l'un des sites les plus importants de Tunisie. Le
+                                    Forum, l'Arc d'Antonin, le théâtre romain, des thermes, des pressoirs à huile
+                                    d'olive, le pont romain et des basiliques byzantines (IVe–VIIe siècles).</p>
+                            </div>
+                        </div>
+                        <div class="info-item-card">
+                            <div class="info-icon gold-icon"><i class="fa-solid fa-building-columns"></i></div>
+                            <div>
+                                <h4>Le Musée Archéologique</h4>
+                                <p>Seul musée de la région Centre-Ouest, réhabilité en avril 2023. 4 salles exposant
+                                    mosaïques, stèles funéraires, statues de marbre et une monnaie hafside en argent
+                                    très rare, grâce à des tablettes numériques interactives.</p>
+                            </div>
+                        </div>
+                        <div class="info-item-card">
+                            <div class="info-icon gold-icon"><i class="fa-solid fa-mountain-sun"></i></div>
+                            <div>
+                                <h4>Centres Culturels</h4>
+                                <p>Le Parc Sfeitla offre théâtre et salles d'exposition artisanales. Le Centre Culturel
+                                    de Semama, au pied du Djebel, mêle modernité et tradition pour valoriser l'artisanat
+                                    local.</p>
+                            </div>
+                        </div>
+                        <a href="circuits.html" class="btn btn-outline" style="margin-top:1rem;"
+                            id="discover-circuits-link">
+                            <i class="fa-solid fa-route"></i> Voir les circuits culturels
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOURISME ÉCOLOGIQUE -->
+        <section class="section-padding background-dark-alt" id="nature">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle" style="color: var(--pine);"><i class="fa-solid fa-mountain"></i> Nature &
+                        Aventure</span>
+                    <h2 class="section-title">Tourisme Écologique, Montagnard et d'Aventure</h2>
+                    <div class="underline" style="background: linear-gradient(90deg, var(--pine), var(--pine-hover));">
+                    </div>
+                    <p class="section-intro">Le Djebel Semama, 7ème sommet de Tunisie, offre un terrain de jeu
+                        exceptionnel pour les amoureux de la nature et de l'aventure.</p>
+                </div>
+                <div class="pillar-feature-row reverse">
+                    <div class="pillar-info-col">
+                        <div class="info-item-card">
+                            <div class="info-icon pine-icon"><i class="fa-solid fa-mountain"></i></div>
+                            <div>
+                                <h4>Djebel Semama — 1314 m</h4>
+                                <p>7ème plus haut sommet de Tunisie, caractérisé par une riche forêt de pins de montagne
+                                    (pins d'Alep) et une faune sauvage exceptionnelle.</p>
+                            </div>
+                        </div>
+                        <div class="info-item-card">
+                            <div class="info-icon pine-icon"><i class="fa-solid fa-water"></i></div>
+                            <div>
+                                <h4>Village d'Aïn Selsela</h4>
+                                <p>Village montagnard réputé pour ses paysages magnifiques, ses sources d'eau abondantes
+                                    et ses sentiers de randonnée, camping et écotourisme.</p>
+                            </div>
+                        </div>
+                        <div class="info-item-card">
+                            <div class="info-icon pine-icon"><i class="fa-solid fa-bicycle"></i></div>
+                            <div>
+                                <h4>VTT, Randonnée & Camping</h4>
+                                <p>Circuits de cyclotourisme sur pistes naturelles, marche en montagne avec des guides
+                                    locaux, camping sous les étoiles et tourisme de chasse réglementé.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pillar-img-card">
+                        <img src="assets/mountain.png" alt="Djebel Semama - Montagne de Sbeïtla" class="pillar-img">
+                        <div class="pillar-img-caption">
+                            <span class="badge pine-badge"><i class="fa-solid fa-mountain"></i> 1314 mètres
+                                d'altitude</span>
+                            <h3>Djebel Semama</h3>
+                            <p>Forêts de pins, sources naturelles et pistes de VTT légendaires</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOURISME AGRICOLE -->
+        <section class="section-padding" id="agricole">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle" style="color: var(--clay);"><i class="fa-solid fa-seedling"></i> Terroir &
+                        Bio</span>
+                    <h2 class="section-title">Tourisme Agricole Biologique</h2>
+                    <div class="underline" style="background: linear-gradient(90deg, var(--clay), var(--gold));"></div>
+                    <p class="section-intro">Sbeïtla produit un terroir d'exception — huile d'olive biologique, pommes
+                        de Sbiba et produits Slow Food certifiés qui rayonnent à l'international.</p>
+                </div>
+                <div class="agri-grid">
+                    <div class="agri-hero-card">
+                        <img src="assets/olive_oil.png" alt="Huile d'olive bio de Sbeïtla" class="agri-hero-img">
+                        <div class="agri-overlay">
+                            <span class="badge clay-badge"><i class="fa-solid fa-leaf"></i> Certifié Slow Food</span>
+                            <h3>L'Or Liquide de Sbeïtla</h3>
+                            <p>Huile d'olive extra-vierge extraite à froid, issue des oliveraies millénaires</p>
+                        </div>
+                    </div>
+                    <div class="agri-cards-col">
+                        <div class="agri-card">
+                            <i class="fa-solid fa-apple-whole" style="color:var(--clay); font-size:2rem;"></i>
+                            <div>
+                                <h4>Festival de la Pomme — Sbiba</h4>
+                                <p>Pommes de haute qualité, exportées à l'international. Un symbole du dynamisme
+                                    agricole local et d'un savoir-faire ancestral.</p>
+                            </div>
+                        </div>
+                        <div class="agri-card">
+                            <i class="fa-solid fa-sun" style="color:var(--gold); font-size:2rem;"></i>
+                            <div>
+                                <h4>Produits Bios — Al-Sharayya (Machrek Chams)</h4>
+                                <p>Huiles d'olive d'exception, cultures fruitières et maraîchères biologiques dans un
+                                    terroir ensoleillé inscrit au réseau Slow Food.</p>
+                            </div>
+                        </div>
+                        <div class="agri-card">
+                            <i class="fa-solid fa-mortar-pestle" style="color:var(--pine); font-size:2rem;"></i>
+                            <div>
+                                <h4>Ateliers « De la Ferme à la Table »</h4>
+                                <p>Participez à la cueillette des olives, à l'extraction de l'huile à froid ou à la
+                                    récolte de légumes bios dans un cadre authentique et chaleureux.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTISANAT -->
+        <section class="section-padding background-dark-alt" id="artisanat">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle" style="color: var(--gold);"><i class="fa-solid fa-hands-holding-circle"></i>
+                        Savoir-Faire</span>
+                    <h2 class="section-title">Patrimoine Immatériel & Artisanat</h2>
+                    <div class="underline"></div>
+                    <p class="section-intro">L'alfa, fibre sauvage signature des steppes de Sbeïtla, est au cœur d'un
+                        artisanat riche et authentique : Margoum, Klim, Flij et sculpture sur pierre.</p>
+                </div>
+                <div class="craft-grid">
+                    <div class="craft-card">
+                        <div class="craft-icon"><i class="fa-solid fa-rug"></i></div>
+                        <h4>Tressage de l'Alfa</h4>
+                        <p>Fibre sauvage récoltée à la main, tressée avec dextérité en paniers, chapeaux, nattes et
+                            luminaires contemporains par les artisanes locales.</p>
+                    </div>
+                    <div class="craft-card">
+                        <div class="craft-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h4>Tissages Traditionnels</h4>
+                        <p>Laine et alfa s'unissent sur le métier vertical (la <em>Sadaya</em>) pour créer le Margoum
+                            aux motifs géométriques, le Klim sobre et le Flij robuste.</p>
+                    </div>
+                    <div class="craft-card">
+                        <div class="craft-icon"><i class="fa-solid fa-hammer"></i></div>
+                        <h4>Sculpture sur Pierre & Bois</h4>
+                        <p>Sculpture fine sur pierre locale et travail du bois transmis de génération en génération par
+                            les maîtres artisans de la région.</p>
+                    </div>
+                    <div class="craft-card">
+                        <div class="craft-icon"><i class="fa-solid fa-bowl-food"></i></div>
+                        <h4>Patrimoine Culinaire</h4>
+                        <p>Barkoukech fait main, pain Tabouna cuit au feu de bois, Chorba Frik et Assida au miel de
+                            Sbeïtla — une tradition culinaire transmise oralement.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="cta-section">
+            <div class="container text-center">
+                <h2>Prêt à Vivre l'Expérience Sbeïtla ?</h2>
+                <p>Réservez votre circuit immersif ou visitez notre boutique de produits du terroir</p>
+                <div class="hero-ctas" style="margin-top: 2rem; margin-bottom: 0;">
+                    <a href="circuits.html" class="btn btn-primary" id="cta-circuits-bottom">
+                        <i class="fa-solid fa-route"></i> Choisir un Circuit
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary" id="cta-contact-bottom">
+                        <i class="fa-solid fa-envelope"></i> Nous Contacter
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="margin-bottom:1rem;">
+                        <span class="logo-icon"><i class="fa-solid fa-monument"></i></span>
+                        <div class="logo-text">
+                            <span class="brand-name">SBEÏTLA</span>
+                            <span class="brand-sub">DMO TOURISME</span>
+                        </div>
+                    </div>
+                    <p>Destination Management Organization de Sbeïtla — votre partenaire pour des expériences
+                        authentiques au cœur de la Tunisie.</p>
+                </div>
+                <div class="footer-links">
+                    <h5>Navigation</h5>
+                    <ul>
+                        <li><a href="index.html">Découvrir Sbeïtla</a></li>
+                        <li><a href="festivals.html">Que faire ?</a></li>
+                        <li><a href="sejourner.html">Planifier votre séjour</a></li>
+                        <li><a href="circuits.html">Les circuits</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h5>Contact DMO</h5>
+                    <p><i class="fa-solid fa-envelope" style="color:var(--gold);"></i> <a
+                            href="mailto:dmosbeitla@gmail.com">dmosbeitla@gmail.com</a></p>
+                    <p style="margin-top:0.5rem;"><i class="fa-brands fa-facebook" style="color:#1877F2;"></i> Dmo
+                        Sbeitla</p>
+                    <p style="margin-top:0.5rem;"><i class="fa-brands fa-instagram" style="color:#E4405F;"></i>
+                        @dmosbeitla</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DMO Sbeïtla. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>

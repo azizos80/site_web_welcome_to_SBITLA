@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sbeïtla Tourisme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo" id="main-logo">
+                <span class="logo-icon"><i class="fa-solid fa-monument"></i></span>
+                <div class="logo-text">
+                    <span class="brand-name">SBEÏTLA</span>
+                    <span class="brand-sub">DMO TOURISME</span>
+                </div>
+            </a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link "><i class="fa-solid fa-compass"></i> Découvrir Sbeïtla</a></li>
+                    <li><a href="festivals.html" class="nav-link "><i class="fa-solid fa-calendar-days"></i> Que faire ?</a></li>
+                    <li><a href="sejourner.html" class="nav-link "><i class="fa-solid fa-bed"></i> Planifier votre séjour</a></li>
+                    <li><a href="circuits.html" class="nav-link active"><i class="fa-solid fa-route"></i> Les circuits</a></li>
+                    <li><a href="boutique.html" class="nav-link "><i class="fa-solid fa-shop"></i> Boutique</a></li>
+                    <li><a href="contact.html" class="nav-link "><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                    <li class="theme-switcher">
+                        <button id="themeToggle" aria-label="Changer le thème" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--text-secondary);">
+                            <i class="fa-solid fa-palette"></i>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main style="padding-top: 80px;">
+
+        <!-- PAGE HERO -->
+        <div class="page-hero" id="circuits-hero">
+            <div class="page-hero-bg" style="background-image: url('assets/mountain.png');"></div>
+            <div class="page-hero-overlay"></div>
+            <div class="page-hero-content">
+                <span class="subtitle"><i class="fa-solid fa-route"></i> Expériences Immersives</span>
+                <h1>Les Circuits de Sbeïtla</h1>
+                <p>Trois circuits de 3 jours chacun, conçus pour vous faire vivre Sbeïtla de l'intérieur — entre ruines romaines, montagnes sauvages et terroir biologique.</p>
+            </div>
+        </div>
+
+        <section class="interactive-circuits-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Expériences Immersives</span>
+                    <h2 class="section-title">Les Circuits</h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="circuit-navigation" id="circuitTabs">
+                    <button class="circuit-tab-btn active" data-circuit="c1">Circuit 1</button>
+                    <button class="circuit-tab-btn" data-circuit="c2">Circuit 2</button>
+                    <button class="circuit-tab-btn" data-circuit="c3">Circuit 3</button>
+                </div>
+
+                <div class="circuit-content-area" id="circuitContent">
+                    
+                    <!-- Circuit 1 -->
+                    <div class="circuit-panel active" id="c1">
+                        <div class="circuit-detail-header">
+                            <div class="circ-header-info">
+                                <span class="badge gold-badge"><i class="fa-solid fa-monument"></i> Tourisme Culturel, Gastronomie Participative</span>
+                                <h3>La Table des Rois Romains</h3>
+                                <p class="circ-desc">Ce circuit casse les codes de la visite passive en transformant le touriste en archéologue d'un jour, en cuisinier traditionnel et en spectateur culturel sous les étoiles.</p>
+                            </div>
+                            <div class="circ-day-nav" data-circuit="c1">
+                                <button class="day-btn active" data-day="1">Jour 1</button>
+                                <button class="day-btn" data-day="2">Jour 2</button>
+                                <button class="day-btn" data-day="3">Jour 3</button>
+                            </div>
+                        </div>
+                        
+                        <div class="days-container">
+                            <!-- Day 1 -->
+                            <div class="day-panel active" data-day-panel="c1-1">
+                                <img src="assets/ruins.png" alt="Ruins" style="width:100%; height:200px; object-fit:cover; border-radius:10px; margin-bottom:1rem;">
+                                <h4 class="day-theme-title"><i class="fa-solid fa-sun gold-text"></i> Jour 1 : L'Immersion Antique et le Repas Sacré</h4>
+                                <div class="timeline-v">
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">09h00 - 12h00 <span class="duration">(3h)</span></div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-map-location-dot"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Chasse aux Trésors Romains</h5>
+                                            <p>Visite théâtralisée du Site Archéologique de Sbeïtla. Les touristes ne font pas que regarder : munis d'une carte interactive (gérée par la DMO), ils doivent localiser des symboles chrétiens cachés dans les basiliques et le Capitole.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">12h30 - 15h30 <span class="duration">(3h)</span></div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-utensils"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>L'Atelier du Goût « Chez l'Habitant »</h5>
+                                            <p>Accueil chaleureux dans une authentique maison de Sbeïtla. Les voyageurs enfilent un tablier pour participer activement à la préparation de la Barkoukech locale et à la cuisson du pain Tabouna.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">16h00 - 18h00 <span class="duration">(2h)</span></div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-building-columns"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Les Secrets du Musée</h5>
+                                            <p>Visite guidée axée sur le storytelling des mosaïques au Musée Archéologique de Sbeïtla.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">19h30 <span class="duration">Nuitée 1</span></div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-bed"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Dîner et Nuitée à l'Hôtel Sufetula</h5>
+                                            <p>Installation, dîner de terroir et nuit à l'Hôtel Sufetula (situé juste à coté du site, offrant une vue imprenable sur les ruines éclairées la nuit).</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Day 2 -->
+                            <div class="day-panel" data-day-panel="c1-2">
+                                <h4 class="day-theme-title"><i class="fa-solid fa-leaf gold-text"></i> Jour 2 : L'Art du Brin d'Alfa et la Magie du Cinéma</h4>
+                                <div class="timeline-v">
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">09h00 - 12h30</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-hands"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Masterclass « Do It Yourself » en Alfa</h5>
+                                            <p>Rendez-vous au Centre Culturel et Récréatif du Parc Sbeïtla pour apprendre à tresser votre propre chapeau ou panier en alfa.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">13h00 - 14h30</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-bowl-food"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Déjeuner Éco-Responsable</h5>
+                                            <p>Salades fraîches et grillades au restaurant de l'Hôtel Sufetula.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">15h00 - 17h30</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-horse"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Balade Contée en Calèche</h5>
+                                            <p>Circuit historique reliant le centre-ville aux arches d'eau romaines oubliées, guidé par un habitant.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">19h00 - 23h00</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-film"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Les Étoiles de Sbeïtla</h5>
+                                            <p>Immersion totale dans l'ouverture des Journées du Cinéma de Carthage (JCC) avec projection en plein air ou participation au Festival International d'Abadla.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Day 3 -->
+                            <div class="day-panel" data-day-panel="c1-3">
+                                <h4 class="day-theme-title"><i class="fa-solid fa-mug-hot gold-text"></i> Jour 3 : Le Rituel du Café des Ruines et Clôture</h4>
+                                <div class="timeline-v">
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">09h00 - 11h30</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-flask"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Initiation à la Distillation</h5>
+                                            <p>Atelier matinal chez l'habitant pour distiller l'armoise blanche et le romarin frais de Sbeitla.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">12h00 - 14h00</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-utensils"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Déjeuner d'Adieu</h5>
+                                            <p>Un grand couscous au bélier parfumé au romarin.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Circuit 2 -->
+                    <div class="circuit-panel" id="c2">
+                        <div class="circuit-detail-header">
+                            <div class="circ-header-info">
+                                <span class="badge pine-badge"><i class="fa-solid fa-mountain"></i> Écotourisme, Cyclotourisme & Rando-Camping à Samama</span>
+                                <h3>Les Sentiers de l'Alfa et des Étoiles</h3>
+                                <p class="circ-desc">Un circuit dynamique, conçu pour les esprits aventuriers combinant effort physique à vélo, bivouac montagnard et reconnexion spirituelle.</p>
+                            </div>
+                            <div class="circ-day-nav" data-circuit="c2">
+                                <button class="day-btn active" data-day="1">Jour 1</button>
+                                <button class="day-btn" data-day="2">Jour 2</button>
+                                <button class="day-btn" data-day="3">Jour 3</button>
+                            </div>
+                        </div>
+                        <div class="days-container">
+                            <div class="day-panel active" data-day-panel="c2-1">
+                                <img src="assets/mountain.png" alt="Mountain" style="width:100%; height:200px; object-fit:cover; border-radius:10px; margin-bottom:1rem;">
+                                <h4 class="day-theme-title"><i class="fa-solid fa-bicycle pine-text"></i> Jour 1 : La Conquête de la Source Sacrée en VTT</h4>
+                                <div class="timeline-v">
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">08h30 - 09h30</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-clipboard-check"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Briefing & Équipement</h5>
+                                            <p>Remise des VTT professionnels et des packs de géolocalisation.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">09h30 - 12h30</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-bicycle"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Échappée Verte vers Ain al-Silsilah</h5>
+                                            <p>Parcours de cyclotourisme (18 km) à travers les oliveraies jusqu'à la source naturelle.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">17h30 - 19h30</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-campground"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Installation du Camp de Base</h5>
+                                            <p>Montage des tentes au pied de la Montagne Samama, près du Centre Culturel International.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="day-panel" data-day-panel="c2-2">
+                                <h4 class="day-theme-title"><i class="fa-solid fa-shoe-prints pine-text"></i> Jour 2 : L'Ascension des Crêtes</h4>
+                                <div class="timeline-v">
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">08h00 - 12h00</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-person-hiking"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Randonnée "Sur les Pas des Bergers"</h5>
+                                            <p>Trekking guidé sur les crêtes de la Montagne Samama avec observation de la faune.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">20h00 - 23h30</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-music"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Rythmes de l'Âme sous les Étoiles</h5>
+                                            <p>Veillée musicale mystique mêlant les flûtes des bergers aux chants spirituels.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="day-panel" data-day-panel="c2-3">
+                                <h4 class="day-theme-title"><i class="fa-solid fa-arrow-down pine-text"></i> Jour 3 : Le Grand Plongeon de Retour</h4>
+                                <div class="timeline-v">
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">09h00 - 12h00</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-bicycle"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Descente Panoramique en VTT</h5>
+                                            <p>Descente à vélo à travers les pistes forestières de pins d'Alep vers Sbeïtla.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Circuit 3 -->
+                    <div class="circuit-panel" id="c3">
+                        <div class="circuit-detail-header">
+                            <div class="circ-header-info">
+                                <span class="badge clay-badge"><i class="fa-solid fa-apple-whole"></i> Agrotourisme Éco-Citoyen & Terroir</span>
+                                <h3>La Route de l'Or Rouge et des Vergers Bios</h3>
+                                <p class="circ-desc">Une immersion exclusive au cœur de l'agriculture biologique et des fêtes saisonnières.</p>
+                            </div>
+                            <div class="circ-day-nav" data-circuit="c3">
+                                <button class="day-btn active" data-day="1">Jour 1</button>
+                                <button class="day-btn" data-day="2">Jour 2</button>
+                                <button class="day-btn" data-day="3">Jour 3</button>
+                            </div>
+                        </div>
+                        <div class="days-container">
+                            <div class="day-panel active" data-day-panel="c3-1">
+                                <h4 class="day-theme-title"><i class="fa-solid fa-seedling clay-text"></i> Jour 1 : La Magie des Vergers de Sbiba</h4>
+                                <div class="timeline-v">
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">10h00 - 13h00</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-apple-whole"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Atelier « Vis ma Vie de Producteur »</h5>
+                                            <p>Immersion dans les vergers de pommiers de Sbiba, cueillette et irrigation.</p>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">15h30 - 18h00</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-bottle-droplet"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Transformation de la Pomme</h5>
+                                            <p>Atelier participatif pour fabriquer du jus de pomme pur et du vinaigre bio.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="day-panel" data-day-panel="c3-2">
+                                <h4 class="day-theme-title"><i class="fa-solid fa-sun clay-text"></i> Jour 2 : L'Échappée Solaire d'Al-Sharayya</h4>
+                                <div class="timeline-v">
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">09h00 - 12h00</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-tractor"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Exploration de la Terre Fertile</h5>
+                                            <p>Visite des exploitations agricoles d'Al-Sharayya Sunshine et extraction de l'huile d'olive à froid.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="day-panel" data-day-panel="c3-3">
+                                <h4 class="day-theme-title"><i class="fa-solid fa-hands clay-text"></i> Jour 3 : Savoir-Faire et Éco-Achat</h4>
+                                <div class="timeline-v">
+                                    <div class="timeline-v-item">
+                                        <div class="time-col">09h00 - 12h00</div>
+                                        <div class="node-col"><div class="timeline-node"><i class="fa-solid fa-rug"></i></div></div>
+                                        <div class="content-col">
+                                            <h5>Atelier de Tissage Éco-Solidaire</h5>
+                                            <p>Rencontre avec les femmes artisanes pour le tissage traditionnel (Sadaya).</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    
+    </main>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo" style="margin-bottom:1rem;">
+                        <span class="logo-icon"><i class="fa-solid fa-monument"></i></span>
+                        <div class="logo-text"><span class="brand-name">SBEÏTLA</span><span class="brand-sub">DMO TOURISME</span></div>
+                    </div>
+                    <p>Destination Management Organization de Sbeïtla — votre partenaire pour des expériences authentiques au cœur de la Tunisie.</p>
+                </div>
+                <div class="footer-links">
+                    <h5>Navigation</h5>
+                    <ul>
+                        <li><a href="index.html">Découvrir Sbeïtla</a></li>
+                        <li><a href="festivals.html">Que faire ?</a></li>
+                        <li><a href="sejourner.html">Planifier votre séjour</a></li>
+                        <li><a href="circuits.html">Les circuits</a></li>
+                        <li><a href="boutique.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h5>Contact DMO</h5>
+                    <p><i class="fa-solid fa-envelope" style="color:var(--gold);"></i> <a href="mailto:dmosbeitla@gmail.com">dmosbeitla@gmail.com</a></p>
+                    <p style="margin-top:0.5rem;"><i class="fa-brands fa-facebook" style="color:#1877F2;"></i> Dmo Sbeitla</p>
+                    <p style="margin-top:0.5rem;"><i class="fa-brands fa-instagram" style="color:#E4405F;"></i> @dmosbeitla</p>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 DMO Sbeïtla. Tous droits réservés.</p></div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

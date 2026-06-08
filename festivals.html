@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sbeïtla Tourisme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo" id="main-logo">
+                <span class="logo-icon"><i class="fa-solid fa-monument"></i></span>
+                <div class="logo-text">
+                    <span class="brand-name">SBEÏTLA</span>
+                    <span class="brand-sub">DMO TOURISME</span>
+                </div>
+            </a>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fa-solid fa-compass"></i> Découvrir Sbeïtla</a></li>
+                    <li><a href="festivals.html" class="nav-link active"><i class="fa-solid fa-calendar-days"></i> Que faire ?</a></li>
+                    <li><a href="sejourner.html" class="nav-link"><i class="fa-solid fa-bed"></i> Planifier votre séjour</a></li>
+                    <li><a href="circuits.html" class="nav-link"><i class="fa-solid fa-route"></i> Les circuits</a></li>
+                    <li><a href="boutique.html" class="nav-link"><i class="fa-solid fa-shop"></i> Boutique</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                    <li class="theme-switcher">
+                        <button id="themeToggle" aria-label="Changer le thème" title="Changer le thème"><i class="fa-solid fa-palette"></i></button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main style="padding-top: 80px;">
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Agenda & Événements</span>
+                    <h2 class="section-title">QUE FAIRE À SBEÏTLA</h2>
+                    <div class="underline"></div>
+                    <p class="section-intro">Découvrez les festivals et manifestations culturelles qui animent notre région tout au long de l'année.</p>
+                </div>
+                
+                <div class="image-wrapper" style="margin: 2rem auto; max-width: 800px;">
+    <img src="assets/festival.png" alt="Festival banner Sbeïtla" class="banner-img" style="width:100%; height:auto; border-radius:10px; box-shadow: var(--shadow-md);">
+</div>
+<div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1px)); gap: 2rem;">
+                    <div class="card" style="padding: 1.5rem; background: var(--bg-card); border-left: 4px solid var(--gold);">
+                        <h4><i class="fa-solid fa-masks-theater"></i> Le Festival International des Abbadilah</h4>
+                        <p>Fondé en 1980, c'est l'un des événements les plus anciens. Il propose des spectacles artistiques variés pour tous les goûts dans le magnifique cadre du théâtre romain.</p>
+                    </div>
+                    
+                    <div class="card" style="padding: 1.5rem; background: var(--bg-card); border-left: 4px solid var(--pine);">
+                        <h4><i class="fa-solid fa-calendar-star"></i> Les Journées Romaines</h4>
+                        <p>Plongez dans l'Antiquité le temps d'un festival, avec des reconstitutions historiques, des défilés et des ateliers artisanaux au cœur du site archéologique.</p>
+                    </div>
+
+                    <div class="card" style="padding: 1.5rem; background: var(--bg-card); border-left: 4px solid var(--clay);">
+                        <h4><i class="fa-solid fa-mountain"></i> Le Festival National de l'Alfa au Mont Semama</h4>
+                        <p>Organisé par le Centre Culturel de Sbeïtla, il valorise la culture pastorale montagnarde à travers des spectacles artistiques, des plats traditionnels et des séminaires scientifiques.</p>
+                    </div>
+
+                    <div class="card" style="padding: 1.5rem; background: var(--bg-card); border-left: 4px solid var(--gold);">
+                        <h4><i class="fa-solid fa-star"></i> La Journée du Tourisme Arabe</h4>
+                        <p>Célébrée au complexe touristique sous le slogan "Tourisme et Investissement", elle met en valeur le patrimoine en vue de son inscription à l'UNESCO.</p>
+                    </div>
+
+                    <div class="card" style="padding: 1.5rem; background: var(--bg-card); border-left: 4px solid var(--tunis-blue);">
+                        <h4><i class="fa-solid fa-moon"></i> Le Festival des Nuits de la Médina & "Angham Al Rouh"</h4>
+                        <p>Événements ramadanesques (chants soufis et animations urbaines) qui stimulent la dynamique économique nocturne.</p>
+                    </div>
+
+                    <div class="card" style="padding: 1.5rem; background: var(--bg-card); border-left: 4px solid var(--text-muted); grid-column: 1 / -1;">
+                        <h4><i class="fa-solid fa-book-open"></i> Les Séminaires de "La Médina" et "L'Andalousie"</h4>
+                        <p>Deux colloques scientifiques internationaux organisés chaque année sur le site archéologique par l'Institut Supérieur des Études Appliquées en Humanités.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container text-center">
+            <p>&copy; 2026 DMO Sbeïtla. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
